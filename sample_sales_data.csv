@@ -1,0 +1,21 @@
+Customer_ID,Age,City,Product_Category,Monthly_Spend,Website_Visits,Ad_Clicks,Purchased,Satisfaction_Score
+C001,22,Delhi,Home Decor,2500,4,2,1,4
+C002,35,Mumbai,Apparel,4200,8,5,1,5
+C003,28,Pune,Home Decor,3100,6,3,1,4
+C004,41,Delhi,Electronics,6500,12,8,1,5
+C005,31,Jaipur,Apparel,3800,7,4,0,3
+C006,25,Mumbai,Home Decor,2700,5,2,1,4
+C007,39,Pune,Electronics,7200,14,9,1,5
+C008,45,Delhi,Home Decor,5100,9,6,1,4
+C009,29,Jaipur,Apparel,3400,6,3,0,3
+C010,33,Pune,Electronics,6900,13,8,1,5
+C011,26,Mumbai,Home Decor,2900,5,3,0,3
+C012,37,Delhi,Apparel,4600,9,6,1,4
+C013,42,Pune,Home Decor,,7,4,1,4
+C014,24,Jaipur,Electronics,6100,11,7,1,5
+C015,30,Mumbai,Apparel,4000,8,5,0,3
+C016,34,Delhi,Home Decor,2800,4,2,1,4
+C017,27,Pune,Electronics,7400,15,10,1,5
+C018,40,Mumbai,Apparel,4300,8,5,0,3
+C019,32,Jaipur,Home Decor,3200,6,3,1,4
+C020,23,Delhi,Electronics,6300,12,8,1,5
