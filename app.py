@@ -88,7 +88,7 @@ cautions.
 with st.sidebar:
     st.header("Gemini API settings")
     api_key = st.text_input("Gemini API key", type="password", value=os.getenv("GEMINI_API_KEY", ""))
-    model = st.text_input("Gemini model", value="gemini-2.5-flash")
+    model = st.text_input("Gemini model", value="gemini-3.8-flash")
     st.caption("Create a key in Google AI Studio. Keep it private; do not commit it to GitHub.")
 
 uploaded = st.file_uploader("Upload your dataset", type=["csv", "xlsx", "xls"])
