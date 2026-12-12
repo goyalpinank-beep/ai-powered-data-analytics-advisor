@@ -18,11 +18,13 @@ streamlit run app.py
 Enter a Gemini API key in the sidebar. Create one at https://aistudio.google.com/app/apikey.
 
 ## Deploy on Render
-Create a new Web Service, connect this repository, choose Python, use build command `pip install -r requirements.txt`, and start command:
-```bash
-streamlit run app.py --server.port $PORT --server.address 0.0.0.0
-```
-Set `GEMINI_API_KEY` as a secret environment variable in Render (never commit the key to GitHub). The app also supports entering the key in the sidebar.
+A `render.yaml` Blueprint is included in the repository.
+
+1. Sign in to Render and choose **New → Blueprint**.
+2. Connect the GitHub repository `goyalpinank-beep/ai-powered-data-analytics-advisor`.
+3. Render reads `render.yaml` and prepares the Streamlit web service.
+4. Provide your `GEMINI_API_KEY` when Render asks for the secret environment variable. Get a key from Google AI Studio. Never commit the key to GitHub or share it in public.
+5. Apply the Blueprint and wait for Render's first deployment to finish. Render will provide the public `.onrender.com` URL.
 
 ## Privacy and limitations
 The application sends the dataset profile and the first eight rows to Gemini when the user requests recommendations. Do not upload confidential or sensitive data without authorization. The app provides recommendations only; it does not train, tune or evaluate machine-learning models. Validate AI suggestions before business use.
